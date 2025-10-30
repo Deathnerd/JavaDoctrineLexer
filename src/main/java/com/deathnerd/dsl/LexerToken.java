@@ -1,10 +1,10 @@
 package com.deathnerd.dsl;
 
 public class LexerToken {
-    public LexerToken(String value, int type, int positon) {
+    public LexerToken(String value, int type, int position) {
         this.value = value;
         this.type = type;
-        this.positon = positon;
+        this.position = position;
     }
 
     /**
@@ -18,5 +18,5 @@ public class LexerToken {
     /**
      * The position of the token in the input string
      */
-    public int positon;
+    public int position;
 }

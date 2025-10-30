@@ -140,7 +140,7 @@ abstract public class AbstractLexer {
     public boolean moveNext() {
         this.peek = 0;
         this.token = this.lookahead;
-        if (this.tokens.size() == this.position - 1) {
+        if (this.position < this.tokens.size()) {
             this.lookahead = this.tokens.get(this.position++);
         } else {
             this.lookahead = null;
